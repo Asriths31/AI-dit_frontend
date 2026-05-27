@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Create AXIOS instance configuration
 export const api = axios.create({
-  baseURL: (import.meta.env.VITE_API_URL as string) || '/api',
+  baseURL: '/api',
   headers: {
     'Content-Type': 'application/json',
   },
@@ -59,7 +59,7 @@ export const auditService = {
     const res = await api.post('/audits', data);
     return res.data.data;
   },
-  
+
   getAuditBySlug: async (slug: string): Promise<IAuditResponse> => {
     const res = await api.get(`/audits/${slug}`);
     return res.data.data;

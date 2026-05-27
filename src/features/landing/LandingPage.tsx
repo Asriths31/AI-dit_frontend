@@ -289,7 +289,7 @@ export const LandingPage: React.FC = () => {
           {[
             {
               q: 'Do I need to connect our AWS, GCP, or billing accounts?',
-              a: 'No. OptimAI is questionnaire-based. You do not need to share passwords, connect API keys, or grant DB access. We process calculations strictly from the answers you provide.',
+              a: 'No. AI-dit is questionnaire-based. You do not need to share passwords, connect API keys, or grant DB access. We process calculations strictly from the answers you provide.',
             },
             {
               q: 'How does the spend recommendation logic work?',

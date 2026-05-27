@@ -35,7 +35,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
               <Sparkles className="w-4.5 h-4.5" />
             </div>
             <span className="font-display font-extrabold text-xl tracking-tight text-slate-900">
-              Optim<span className="text-indigo-600 font-medium">AI</span>
+              AI-dit
             </span>
           </Link>
 
@@ -136,7 +136,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
               <div className="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white">
                 <Sparkles className="w-4 h-4" />
               </div>
-              <span className="font-display font-extrabold text-lg text-slate-900">OptimAI</span>
+              <span className="font-display font-extrabold text-lg text-slate-900">AI-dit</span>
             </div>
             <p className="text-sm text-slate-500 max-w-sm">
               Deterministic, production-grade spending analysis. Safely audit team software licenses and API keys to cut operations bloat.
@@ -184,7 +184,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
           </div>
         </div>
         <div className="max-w-7xl mx-auto border-t border-slate-100 mt-10 pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-slate-400">
-          <p>© {new Date().getFullYear()} OptimAI Technologies. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} AI-dit Technologies. All rights reserved.</p>
           <div className="flex gap-6 mt-4 md:mt-0">
             <span className="hover:text-indigo-600 transition-colors cursor-pointer">Privacy Policy</span>
             <span className="hover:text-indigo-600 transition-colors cursor-pointer">Terms of Service</span>
